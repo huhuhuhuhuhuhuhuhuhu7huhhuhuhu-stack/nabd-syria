@@ -13,7 +13,7 @@ nav{background:#17453a}.nav{max-width:1120px;margin:auto;display:flex;gap:22px;p
 .hero{background:linear-gradient(120deg,#0b6548,#173c34);color:white;padding:48px 20px}.hero>div{max-width:1080px;margin:auto}.hero h1{font-size:clamp(28px,5vw,46px);margin:0 0 8px}.hero p{max-width:650px;color:#e0eee8;margin:0 0 22px}.pill{display:inline-block;background:#f2c94c;color:#24342d;padding:7px 14px;border-radius:30px;font-size:13px;font-weight:bold}
 .wrap{max-width:1120px;margin:30px auto;padding:0 20px}.section-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}.section-head h2{margin:0;font-size:23px}.hint{color:var(--muted);font-size:12px}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:var(--card);border:1px solid var(--line);border-radius:15px;padding:19px;box-shadow:0 5px 18px #102c2708}.badge{font-size:12px;color:var(--green);font-weight:bold}.card h3{font-size:18px;line-height:1.5;margin:8px 0}.card p{color:var(--muted);font-size:14px;margin:0 0 12px}.card a{display:inline-block;color:#075f43;font-weight:bold;margin-top:8px}.meta{font-size:12px;color:#87918e;border-top:1px solid var(--line);padding-top:10px}
-.news-card{display:flex;flex-direction:column;min-height:220px}.news-card h3 a{color:var(--ink);text-decoration:none}.news-card h3 a:hover{text-decoration:underline;color:var(--green)}.news-card .meta{margin-top:auto}.news-error{grid-column:1/-1}\n.notice{background:#fff8df;border:1px solid #f1df9b;padding:13px 16px;border-radius:12px;color:#655321;font-size:13px;margin:20px 0}
+.news-card{display:flex;flex-direction:column;min-height:220px}.news-card h3 a{color:var(--ink);text-decoration:none}.news-card h3 a:hover{text-decoration:underline;color:var(--green)}.news-card .meta{margin-top:auto}.news-error{grid-column:1/-1}.news-tools{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 18px}.news-tools input{flex:1;min-width:190px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font:inherit;background:#fff}.news-tools button{border:0;border-radius:10px;padding:10px 16px;background:var(--green);color:#fff;font:inherit;cursor:pointer}.statline{font-size:12px;color:var(--muted);margin:8px 0}\n.notice{background:#fff8df;border:1px solid #f1df9b;padding:13px 16px;border-radius:12px;color:#655321;font-size:13px;margin:20px 0}
 .poll{max-width:720px}.poll label{display:block;border:1px solid var(--line);border-radius:10px;padding:10px 13px;margin:9px 0;cursor:pointer}.poll button{background:var(--green);color:#fff;border:0;padding:10px 22px;border-radius:9px;font-size:15px;cursor:pointer;margin-top:8px}.result{height:8px;background:#e9efec;border-radius:8px;overflow:hidden;margin:5px 0}.result i{display:block;height:100%;background:var(--green)}
 footer{background:#102c27;color:#d4e1dc;padding:25px 20px;text-align:center;margin-top:45px;font-size:13px}
 @media(max-width:800px){.grid{grid-template-columns:1fr 1fr}}@media(max-width:540px){.grid{grid-template-columns:1fr}.top{padding:16px}.hero{padding:35px 18px}.wrap{margin:22px auto}}
@@ -23,33 +23,43 @@ footer{background:#102c27;color:#d4e1dc;padding:25px 20px;text-align:center;marg
 <nav><div class="nav"><a href="#home">الرئيسية</a><a href="#news">آخر الأخبار</a><a href="#sources">مصادر الأخبار</a><a href="#society">المجتمع</a><a href="#culture">الثقافة</a><a href="#poll">شارك برأيك</a><a href="#about">عن الموقع</a></div></nav>
 <section class="hero" id="home"><div><span class="pill">من سوريا وإليها</span><h1>نبض سوريا.. حكاية بلد وأهله</h1><p>مساحة لمتابعة الشأن السوري، والتعرّف إلى قصص المجتمع والثقافة والاقتصاد، مع احترام تعدد الآراء والتحقق من المعلومات.</p><a href="#news" class="pill" style="text-decoration:none">تصفح الموضوعات ↓</a></div></section>
 <main class="wrap">
-<div class="notice"><strong>تنويه مهم:</strong> الموقع يعمل، لكن لا توجد به حتى الآن تغذية أخبار آلية. الموضوعات أدناه تعريفية وليست أخبارًا عاجلة. نعرض روابط المصادر الأصلية بدل اختلاق أخبار أو نسبتها لجهات دون تحقق.</div>
-<section id="news"><div class="section-head"><h2>آخر أخبار سوريا</h2><span class="hint" id="newsUpdated">تُحدّث تلقائيًا عند توفر الأخبار</span></div><div class="notice">العناوين والملخصات أدناه مأخوذة من خلاصات المصادر الأصلية. اضغط على عنوان الخبر لقراءة التقرير كاملًا لدى الناشر. قد تتأخر التحديثات قليلًا.</div><div class="grid" id="newsGrid" aria-live="polite"><article class="card"><p>جارٍ تحميل آخر الأخبار…</p></article></div></section>
+
+<section id="news"><div class="section-head"><h2>آخر أخبار سوريا</h2><span class="hint" id="newsUpdated">تُحدّث تلقائيًا عند توفر الأخبار</span></div><div class="notice">تُجمع العناوين من خلاصات إخبارية عامة، وقد تتأخر التحديثات. اضغط على الخبر لقراءة النص الكامل لدى الناشر الأصلي.</div><div class="news-tools"><input id="newsSearch" type="search" placeholder="ابحث في عناوين الأخبار…" aria-label="ابحث في الأخبار"><button id="refreshNews" type="button">تحديث الأخبار ↻</button></div><div class="statline" id="newsCount" aria-live="polite"></div><div class="grid" id="newsGrid" aria-live="polite"><article class="card"><p>جارٍ تحميل آخر الأخبار…</p></article></div></section>
 <section id="sources" style="margin-top:34px"><div class="section-head"><h2>مصادر لمتابعة الأخبار</h2><span class="hint">افتح المصدر واقرأ التقرير الأصلي</span></div><div class="grid"><article class="card"><span class="badge">أخبار دولية</span><h3>BBC News عربي</h3><p>تغطية إخبارية باللغة العربية، ويمكن البحث داخل الموقع عن أخبار سوريا.</p><a href="https://www.bbc.com/arabic" target="_blank" rel="noopener">زيارة المصدر ↗</a></article><article class="card"><span class="badge">أخبار إقليمية</span><h3>الجزيرة</h3><p>متابعة التقارير والتغطيات المتعلقة بسوريا والمنطقة.</p><a href="https://www.aljazeera.net/" target="_blank" rel="noopener">زيارة المصدر ↗</a></article><article class="card"><span class="badge">معلومات إنسانية</span><h3>الأمم المتحدة – سوريا</h3><p>بيانات وتقارير رسمية حول الشؤون الإنسانية والعمل الأممي في سوريا.</p><a href="https://syria.un.org/" target="_blank" rel="noopener">زيارة المصدر ↗</a></article></div></section>\n<section id="society" style="margin-top:34px"><div class="section-head"><h2>كيف نتحقق من الخبر؟</h2></div><div class="card"><p>تحقق من تاريخ النشر، واقرأ الخبر كاملًا، وقارن بين أكثر من مصدر مستقل، وابحث عن المصدر الأصلي للصورة أو التصريح. لا تشارك المعلومات غير المؤكدة.</p></div></section>
 <section id="poll" style="margin-top:34px"><div class="section-head"><h2>استطلاع رأي تجريبي</h2></div><div class="card poll"><h3>ما الموضوع الذي تود متابعة تقارير أكثر عنه؟</h3><form id="pollForm"><label><input type="radio" name="choice" value="المجتمع والخدمات" required> المجتمع والخدمات</label><label><input type="radio" name="choice" value="التعليم والشباب"> التعليم والشباب</label><label><input type="radio" name="choice" value="الثقافة والتراث"> الثقافة والتراث</label><label><input type="radio" name="choice" value="الاقتصاد والمشروعات"> الاقتصاد والمشروعات</label><button type="submit">صوّت</button></form><div id="pollResult" aria-live="polite"></div><p class="hint">استطلاع غير علمي للتفاعل فقط، ولا يمثل جميع السوريين. تُحفظ المشاركة على هذا الجهاز فقط.</p></div></section>
 <section id="about" style="margin-top:34px"><div class="section-head"><h2>عن نبض سوريا</h2></div><div class="card"><p>نبض سوريا مشروع إعلامي تجريبي يهدف إلى تقديم محتوى واضح ومتوازن عن المجتمع السوري. نلتزم بالفصل بين الخبر والرأي، وإظهار المصادر والتصحيحات عند نشر مواد إخبارية فعلية.</p><p class="hint">للتواصل: أضف لاحقًا بريدًا رسميًا أو نموذج تواصل بعد تجهيز بيانات المشروع.</p></div></section>
 </main><footer>© <span id="year"></span> نبض سوريا · منصة مستقلة تجريبية · تحقّق قبل أن تشارك</footer>
 <script>
 document.getElementById('year').textContent=new Date().getFullYear();
+let allNews=[];
+function safeText(value){return String(value||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+function renderNews(){
+ const grid=document.getElementById('newsGrid');
+ const query=(document.getElementById('newsSearch').value||'').trim().toLocaleLowerCase('ar');
+ const items=allNews.filter(item=>(String(item.title||'')+' '+String(item.summary||'')+' '+String(item.source||'')).toLocaleLowerCase('ar').includes(query));
+ document.getElementById('newsCount').textContent='عدد النتائج: '+items.length+' من '+allNews.length;
+ if(!items.length){grid.innerHTML='<article class="card news-error"><p>لا توجد نتائج مطابقة. جرّب كلمة بحث أخرى.</p></article>';return;}
+ grid.innerHTML=items.map(item=>{
+  const title=safeText(item.title||'خبر'),summary=safeText(item.summary||''),source=safeText(item.source||'مصدر');
+  const date=item.published?new Date(item.published).toLocaleString('ar-EG'):'تاريخ النشر غير متاح';
+  const url=/^https:\/\//.test(item.link||'')?item.link:'#sources';
+  return '<article class="card news-card"><span class="badge">'+source+'</span><h3><a href="'+url.replace(/"/g,'%22')+'" target="_blank" rel="noopener noreferrer">'+title+'</a></h3><p>'+summary+'</p><div class="meta">'+safeText(date)+' · <a href="'+url.replace(/"/g,'%22')+'" target="_blank" rel="noopener noreferrer">قراءة المصدر ↗</a></div></article>';
+ }).join('');
+}
 async function loadNews(){
- const grid=document.getElementById('newsGrid'), updated=document.getElementById('newsUpdated');
+ const grid=document.getElementById('newsGrid'),updated=document.getElementById('newsUpdated'),button=document.getElementById('refreshNews');
+ button.disabled=true;button.textContent='جارٍ التحديث…';
  try{
   const response=await fetch('news.json?ts='+Date.now(),{cache:'no-store'});
-  if(!response.ok) throw new Error('news feed unavailable');
-  const data=await response.json();
-  const items=Array.isArray(data.items)?data.items:[];
+  if(!response.ok)throw new Error('news feed unavailable');
+  const data=await response.json();allNews=Array.isArray(data.items)?data.items:[];
   updated.textContent=data.updated_at?'آخر تحديث: '+new Date(data.updated_at).toLocaleString('ar-EG'):'آخر الأخبار';
-  if(!items.length){grid.innerHTML='<article class="card news-error"><p>لا توجد أخبار سورية مطابقة في آخر تحديث. حاول لاحقًا أو تابع المصادر الأصلية في قسم المصادر.</p></article>';return;}
-  grid.innerHTML=items.map(item=>{
-   const title=String(item.title||'خبر').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-   const summary=String(item.summary||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-   const source=String(item.source||'مصدر').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-   const date=item.published?new Date(item.published).toLocaleString('ar-EG'):'تاريخ النشر غير متاح';
-   const url=/^https:\/\//.test(item.link||'')?item.link:'#sources';
-   return '<article class="card news-card"><span class="badge">'+source+'</span><h3><a href="'+url.replace(/"/g,'%22')+'" target="_blank" rel="noopener noreferrer">'+title+'</a></h3><p>'+summary+'</p><div class="meta">'+date+' · <a href="'+url.replace(/"/g,'%22')+'" target="_blank" rel="noopener noreferrer">قراءة المصدر ↗</a></div></article>';
-  }).join('');
- }catch(e){grid.innerHTML='<article class="card news-error"><p>تعذّر تحميل الأخبار الآن. يمكنك فتح المصادر الأصلية من القسم أدناه.</p></article>';}
+  renderNews();
+ }catch(e){grid.innerHTML='<article class="card news-error"><p>تعذّر تحميل الأخبار الآن. يمكنك فتح المصادر الأصلية من القسم أدناه.</p></article>';document.getElementById('newsCount').textContent='';}
+ finally{button.disabled=false;button.textContent='تحديث الأخبار ↻';}
 }
+document.getElementById('newsSearch').addEventListener('input',renderNews);
+document.getElementById('refreshNews').addEventListener('click',loadNews);
 loadNews();
 const key='nabdSyriaPoll';
 document.getElementById('pollForm').addEventListener('submit',e=>{e.preventDefault();const v=new FormData(e.target).get('choice');localStorage.setItem(key,v);render();});
