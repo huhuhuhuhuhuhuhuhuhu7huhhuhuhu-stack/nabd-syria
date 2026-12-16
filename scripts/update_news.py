@@ -13,7 +13,7 @@ FEEDS = [
     ("الجزيرة", "https://www.aljazeera.net/rss"),
     ("أخبار سوريا عبر Google News", "https://news.google.com/rss/search?q=%D8%B3%D9%88%D8%B1%D9%8A%D8%A7&hl=ar&gl=EG&ceid=EG:ar"),
 ]
-KEYWORDS = ("سوريا", "السوري", "السورية", "دمشق", "حلب", "حمص", "حماة", "اللاذقية", "درعا", "السويداء", "القامشلي", "إدلب", "دير الزور", "الحسكة", "الرقة", "طرطوس")
+KEYWORDS = ("سوريا", "السوري", "السورية", "دمشق", "حلب", "حمص", "حماة", "اللاذقية", "درعا", "السويداء", "القامشلي", "إدلب", "دير الزور", "الحسكة", "الرقة", "طرطوس")\nEXCLUDE_TERMS = ("إحراق", "حرق", "ذبح", "تفجير", "انفجار", "مجزرة", "جثث", "دماء", "اغتصاب", "انتحار", "إعدام", "مقتل", "قتل", "هجوم مسلح", "قصف")
 
 def clean(value):
     value = re.sub(r"<[^>]+>", " ", value or "")
@@ -52,7 +52,7 @@ for source, url in FEEDS:
                 link = node.attrib.get("href", "") if node is not None else ""
             published = parse_date(get_text("pubDate") or get_text("published") or get_text("updated"))
             haystack = (title + " " + description).lower()
-            if not title or not link.startswith("http") or not any(k in haystack for k in KEYWORDS):
+            if not title or not link.startswith("http") or not any(k in haystack for k in KEYWORDS) or any(k in haystack for k in EXCLUDE_TERMS):
                 continue
             if link in seen:
                 continue
