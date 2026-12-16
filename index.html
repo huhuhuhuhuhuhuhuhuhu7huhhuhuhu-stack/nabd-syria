@@ -5,19 +5,53 @@
 <meta name="description" content="نبض سوريا - نافذة لمتابعة الأخبار والمجتمع والثقافة في سوريا">
 <title>نبض سوريا | الخبر من الناس</title>
 <style>
-:root{--bg:#f2f5f3;--ink:#10251f;--muted:#465a53;--green:#08734f;--red:#b83242;--card:#fff;--line:#d5e0da}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.8}
-header{background:#102c27;color:#fff}.top{max-width:1120px;margin:auto;padding:22px 20px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
-.brand{font-size:28px;font-weight:800}.brand span{color:#f2c94c}.tag{color:#c9d9d3;font-size:13px}
-nav{background:#17453a}.nav{max-width:1120px;margin:auto;display:flex;gap:22px;padding:10px 20px;overflow:auto}.nav a{color:#fff;text-decoration:none;white-space:nowrap;font-size:14px}
-.hero{background:linear-gradient(120deg,#0b6548,#173c34);color:white;padding:48px 20px}.hero>div{max-width:1080px;margin:auto}.hero h1{font-size:clamp(28px,5vw,46px);margin:0 0 8px}.hero p{max-width:650px;color:#e0eee8;margin:0 0 22px}.pill{display:inline-block;background:#f2c94c;color:#24342d;padding:7px 14px;border-radius:30px;font-size:13px;font-weight:bold}
-.wrap{max-width:1120px;margin:30px auto;padding:0 20px}.section-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}.section-head h2{margin:0;font-size:23px}.hint{color:var(--muted);font-size:12px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:var(--card);border:1px solid var(--line);border-radius:15px;padding:19px;box-shadow:0 5px 18px #102c2708}.badge{font-size:12px;color:var(--green);font-weight:bold}.card h3{font-size:18px;line-height:1.5;margin:8px 0}.card p{color:var(--muted);font-size:14px;margin:0 0 12px}.card a{display:inline-block;color:#075f43;font-weight:bold;margin-top:8px}.meta{font-size:12px;color:#87918e;border-top:1px solid var(--line);padding-top:10px}
-.news-card{display:flex;flex-direction:column;min-height:220px}.news-card h3 a{color:var(--ink);text-decoration:none}.news-card h3 a:hover{text-decoration:underline;color:var(--green)}.news-card .meta{margin-top:auto}.news-error{grid-column:1/-1}.news-tools{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 18px}.news-tools input{flex:1;min-width:190px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font:inherit;background:#fff}.news-tools button{border:0;border-radius:10px;padding:10px 16px;background:var(--green);color:#fff;font:inherit;cursor:pointer}.statline{font-size:12px;color:var(--muted);margin:8px 0}
+:root{--bg:#f4f7f5;--ink:#152923;--muted:#65766f;--green:#087653;--green2:#0b4b3b;--gold:#f2c94c;--card:#fff;--line:#dce6e0;--shadow:0 12px 32px rgba(15,50,38,.07)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.8}
+a{color:var(--green)}
+header{background:linear-gradient(120deg,#102c27,#174b3c);color:#fff}
+.top{max-width:1160px;margin:auto;padding:22px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.brand{font-size:30px;font-weight:900;letter-spacing:-1px}.brand span{color:var(--gold)}
+.tag{color:#c9d9d3;font-size:13px}
+nav{background:#17453a;position:sticky;top:0;z-index:20;box-shadow:0 5px 18px #102c2720}
+.nav{max-width:1160px;margin:auto;display:flex;gap:24px;padding:9px 22px;overflow:auto}
+.nav a{color:#fff;text-decoration:none;white-space:nowrap;font-size:14px;opacity:.9}
+.nav a:hover{color:var(--gold);opacity:1}
+.hero{background:radial-gradient(circle at 85% 20%,#26765b 0,transparent 35%),linear-gradient(120deg,#0b6548,#153b32);color:white;padding:62px 22px}
+.hero>div{max-width:1100px;margin:auto}.hero h1{font-size:clamp(30px,5vw,49px);line-height:1.25;margin:12px 0}
+.hero p{max-width:680px;color:#e0eee8;margin:0 0 25px;font-size:16px}
+.pill{display:inline-block;background:var(--gold);color:#24342d;padding:7px 15px;border-radius:30px;font-size:13px;font-weight:bold}
+.wrap{max-width:1160px;margin:34px auto;padding:0 22px}
+.section-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px;flex-wrap:wrap}
+.section-head h2{margin:0;font-size:25px}.hint{color:var(--muted);font-size:12px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:17px;padding:21px;box-shadow:var(--shadow)}
+.badge{font-size:12px;color:var(--green);font-weight:bold}
+.card h3{font-size:18px;line-height:1.5;margin:8px 0}.card p{color:var(--muted);font-size:14px;margin:0 0 12px}
+.card a{display:inline-block;color:#075f43;font-weight:bold;margin-top:8px}
+.meta{font-size:12px;color:#87918e;border-top:1px solid var(--line);padding-top:10px}
+.news-card{display:flex;flex-direction:column;min-height:230px;transition:transform .18s ease,box-shadow .18s ease}
+.news-card:hover{transform:translateY(-3px);box-shadow:0 16px 36px rgba(15,50,38,.12)}
+.news-card h3 a{color:var(--ink);text-decoration:none}.news-card h3 a:hover{text-decoration:underline;color:var(--green)}
+.news-card .meta{margin-top:auto}.news-error{grid-column:1/-1}
+.news-tools{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 18px}
+.news-tools input{flex:1;min-width:190px;padding:12px 15px;border:1px solid var(--line);border-radius:11px;font:inherit;background:#fff;outline:none}
+.news-tools input:focus{border-color:var(--green);box-shadow:0 0 0 3px #08765318}
+.news-tools button,.poll button{border:0;border-radius:11px;padding:11px 18px;background:var(--green);color:#fff;font:inherit;cursor:pointer}
+.news-tools button:hover,.poll button:hover{background:var(--green2)}
+.news-tools button:disabled{opacity:.65;cursor:wait}
+.statline{font-size:12px;color:var(--muted);margin:8px 0}
 .notice{background:#fff8df;border:1px solid #f1df9b;padding:13px 16px;border-radius:12px;color:#655321;font-size:13px;margin:20px 0}
-.poll{max-width:720px}.poll label{display:block;border:1px solid var(--line);border-radius:10px;padding:10px 13px;margin:9px 0;cursor:pointer}.poll button{background:var(--green);color:#fff;border:0;padding:10px 22px;border-radius:9px;font-size:15px;cursor:pointer;margin-top:8px}.result{height:8px;background:#e9efec;border-radius:8px;overflow:hidden;margin:5px 0}.result i{display:block;height:100%;background:var(--green)}
-footer{background:#102c27;color:#d4e1dc;padding:25px 20px;text-align:center;margin-top:45px;font-size:13px}
-@media(max-width:800px){.grid{grid-template-columns:1fr 1fr}}@media(max-width:540px){.grid{grid-template-columns:1fr}.top{padding:16px}.hero{padding:35px 18px}.wrap{margin:22px auto}}</style></head>
+.poll{max-width:760px}.poll label{display:block;border:1px solid var(--line);border-radius:11px;padding:11px 14px;margin:9px 0;cursor:pointer;background:#fbfdfb}
+.poll label:hover{border-color:#93b9a7}.poll button{margin-top:8px}
+.result{height:8px;background:#e9efec;border-radius:8px;overflow:hidden;margin:5px 0}.result i{display:block;height:100%;background:var(--green)}
+footer{background:#102c27;color:#d4e1dc;padding:27px 20px;text-align:center;margin-top:50px;font-size:13px}
+:focus-visible{outline:3px solid #e4b92f;outline-offset:3px}
+@media(max-width:820px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{padding:48px 22px}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}.top{padding:16px 18px}.brand{font-size:26px}.hero{padding:38px 18px}.wrap{margin:25px auto;padding:0 16px}.section-head h2{font-size:21px}.news-card{min-height:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+</style></head>
 <body>
 <header><div class="top"><div><div class="brand">نبض <span>سوريا</span> 🇸🇾</div><div class="tag">نافذة على الخبر والمجتمع والثقافة</div></div><span class="pill">صوت المعلومة</span></div></header>
 <nav><div class="nav"><a href="#home">الرئيسية</a><a href="#news">آخر الأخبار</a><a href="#sources">مصادر الأخبار</a><a href="#society">المجتمع</a><a href="#culture">الثقافة</a><a href="#poll">شارك برأيك</a><a href="#about">عن الموقع</a></div></nav>
@@ -27,8 +61,8 @@ footer{background:#102c27;color:#d4e1dc;padding:25px 20px;text-align:center;marg
 <section id="news"><div class="section-head"><h2>آخر أخبار سوريا</h2><span class="hint" id="newsUpdated">تُحدّث تلقائيًا عند توفر الأخبار</span></div><div class="notice">تُجمع العناوين من خلاصات إخبارية عامة، وقد تتأخر التحديثات. اضغط على الخبر لقراءة النص الكامل لدى الناشر الأصلي.</div><div class="news-tools"><input id="newsSearch" type="search" placeholder="ابحث في عناوين الأخبار…" aria-label="ابحث في الأخبار"><button id="refreshNews" type="button">تحديث الأخبار ↻</button></div><div class="statline" id="newsCount" aria-live="polite"></div><div class="grid" id="newsGrid" aria-live="polite"><article class="card"><p>جارٍ تحميل آخر الأخبار…</p></article></div></section>
 <section id="sources" style="margin-top:34px"><div class="section-head"><h2>مصادر لمتابعة الأخبار</h2><span class="hint">افتح المصدر واقرأ التقرير الأصلي</span></div><div class="grid"><article class="card"><span class="badge">أخبار دولية</span><h3>BBC News عربي</h3><p>تغطية إخبارية باللغة العربية، ويمكن البحث داخل الموقع عن أخبار سوريا.</p><a href="https://www.bbc.com/arabic" target="_blank" rel="noopener">زيارة المصدر ↗</a></article><article class="card"><span class="badge">أخبار إقليمية</span><h3>الجزيرة</h3><p>متابعة التقارير والتغطيات المتعلقة بسوريا والمنطقة.</p><a href="https://www.aljazeera.net/" target="_blank" rel="noopener">زيارة المصدر ↗</a></article><article class="card"><span class="badge">معلومات إنسانية</span><h3>الأمم المتحدة – سوريا</h3><p>بيانات وتقارير رسمية حول الشؤون الإنسانية والعمل الأممي في سوريا.</p><a href="https://syria.un.org/" target="_blank" rel="noopener">زيارة المصدر ↗</a></article></div></section>
 <section id="society" style="margin-top:34px"><div class="section-head"><h2>كيف نتحقق من الخبر؟</h2></div><div class="card"><p>تحقق من تاريخ النشر، واقرأ الخبر كاملًا، وقارن بين أكثر من مصدر مستقل، وابحث عن المصدر الأصلي للصورة أو التصريح. لا تشارك المعلومات غير المؤكدة.</p></div></section>
-<section id="poll" style="margin-top:34px"><div class="section-head"><h2>استطلاع رأي تجريبي</h2></div><div class="card poll"><h3>ما الموضوع الذي تود متابعة تقارير أكثر عنه؟</h3><form id="pollForm"><label><input type="radio" name="choice" value="المجتمع والخدمات" required> المجتمع والخدمات</label><label><input type="radio" name="choice" value="التعليم والشباب"> التعليم والشباب</label><label><input type="radio" name="choice" value="الثقافة والتراث"> الثقافة والتراث</label><label><input type="radio" name="choice" value="الاقتصاد والمشروعات"> الاقتصاد والمشروعات</label><button type="submit">صوّت</button></form><div id="pollResult" aria-live="polite"></div><p class="hint">استطلاع غير علمي للتفاعل فقط، ولا يمثل جميع السوريين. تُحفظ المشاركة على هذا الجهاز فقط.</p></div></section>
-<section id="about" style="margin-top:34px"><div class="section-head"><h2>عن نبض سوريا</h2></div><div class="card"><p>نبض سوريا مشروع إعلامي تجريبي يهدف إلى تقديم محتوى واضح ومتوازن عن المجتمع السوري. نلتزم بالفصل بين الخبر والرأي، وإظهار المصادر والتصحيحات عند نشر مواد إخبارية فعلية.</p><p class="hint">للتواصل: أضف لاحقًا بريدًا رسميًا أو نموذج تواصل بعد تجهيز بيانات المشروع.</p></div></section>
+<section id="poll" style="margin-top:34px"><div class="section-head"><h2>شاركنا رأيك</h2></div><div class="card poll"><h3>ما الموضوع الذي تود متابعة تقارير أكثر عنه؟</h3><form id="pollForm"><label><input type="radio" name="choice" value="المجتمع والخدمات" required> المجتمع والخدمات</label><label><input type="radio" name="choice" value="التعليم والشباب"> التعليم والشباب</label><label><input type="radio" name="choice" value="الثقافة والتراث"> الثقافة والتراث</label><label><input type="radio" name="choice" value="الاقتصاد والمشروعات"> الاقتصاد والمشروعات</label><button type="submit">صوّت</button></form><div id="pollResult" aria-live="polite"></div><p class="hint">تصويت تجريبي للتفاعل فقط، لا يمثل جميع السوريين، ويُحفظ اختيارك على هذا الجهاز وحده وليس في قاعدة بيانات عامة.</p></div></section>
+<section id="about" style="margin-top:34px"><div class="section-head"><h2>عن نبض سوريا</h2></div><div class="card"><p>نبض سوريا مشروع إعلامي تجريبي يهدف إلى تقديم محتوى واضح ومتوازن عن المجتمع السوري. نلتزم بالفصل بين الخبر والرأي، وإظهار المصادر والتصحيحات عند نشر مواد إخبارية فعلية.</p><p class="hint">الموقع مشروع إعلامي مستقل وتجريبي. تُنسب الأخبار إلى مصادرها الأصلية، ويُنصح دائمًا بمراجعة التقرير الكامل قبل مشاركة أي معلومة.</p></div></section>
 </main><footer>© <span id="year"></span> نبض سوريا · منصة مستقلة تجريبية · تحقّق قبل أن تشارك</footer>
 
 <script>
