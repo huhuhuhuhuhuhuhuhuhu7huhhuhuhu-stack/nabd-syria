@@ -13,7 +13,8 @@ nav{background:#17453a}.nav{max-width:1120px;margin:auto;display:flex;gap:22px;p
 .hero{background:linear-gradient(120deg,#0b6548,#173c34);color:white;padding:48px 20px}.hero>div{max-width:1080px;margin:auto}.hero h1{font-size:clamp(28px,5vw,46px);margin:0 0 8px}.hero p{max-width:650px;color:#e0eee8;margin:0 0 22px}.pill{display:inline-block;background:#f2c94c;color:#24342d;padding:7px 14px;border-radius:30px;font-size:13px;font-weight:bold}
 .wrap{max-width:1120px;margin:30px auto;padding:0 20px}.section-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}.section-head h2{margin:0;font-size:23px}.hint{color:var(--muted);font-size:12px}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:var(--card);border:1px solid var(--line);border-radius:15px;padding:19px;box-shadow:0 5px 18px #102c2708}.badge{font-size:12px;color:var(--green);font-weight:bold}.card h3{font-size:18px;line-height:1.5;margin:8px 0}.card p{color:var(--muted);font-size:14px;margin:0 0 12px}.card a{display:inline-block;color:#075f43;font-weight:bold;margin-top:8px}.meta{font-size:12px;color:#87918e;border-top:1px solid var(--line);padding-top:10px}
-.news-card{display:flex;flex-direction:column;min-height:220px}.news-card h3 a{color:var(--ink);text-decoration:none}.news-card h3 a:hover{text-decoration:underline;color:var(--green)}.news-card .meta{margin-top:auto}.news-error{grid-column:1/-1}.news-tools{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 18px}.news-tools input{flex:1;min-width:190px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font:inherit;background:#fff}.news-tools button{border:0;border-radius:10px;padding:10px 16px;background:var(--green);color:#fff;font:inherit;cursor:pointer}.statline{font-size:12px;color:var(--muted);margin:8px 0}\n.notice{background:#fff8df;border:1px solid #f1df9b;padding:13px 16px;border-radius:12px;color:#655321;font-size:13px;margin:20px 0}
+.news-card{display:flex;flex-direction:column;min-height:220px}.news-card h3 a{color:var(--ink);text-decoration:none}.news-card h3 a:hover{text-decoration:underline;color:var(--green)}.news-card .meta{margin-top:auto}.news-error{grid-column:1/-1}.news-tools{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 18px}.news-tools input{flex:1;min-width:190px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font:inherit;background:#fff}.news-tools button{border:0;border-radius:10px;padding:10px 16px;background:var(--green);color:#fff;font:inherit;cursor:pointer}.statline{font-size:12px;color:var(--muted);margin:8px 0}
+.notice{background:#fff8df;border:1px solid #f1df9b;padding:13px 16px;border-radius:12px;color:#655321;font-size:13px;margin:20px 0}
 .poll{max-width:720px}.poll label{display:block;border:1px solid var(--line);border-radius:10px;padding:10px 13px;margin:9px 0;cursor:pointer}.poll button{background:var(--green);color:#fff;border:0;padding:10px 22px;border-radius:9px;font-size:15px;cursor:pointer;margin-top:8px}.result{height:8px;background:#e9efec;border-radius:8px;overflow:hidden;margin:5px 0}.result i{display:block;height:100%;background:var(--green)}
 footer{background:#102c27;color:#d4e1dc;padding:25px 20px;text-align:center;margin-top:45px;font-size:13px}
 @media(max-width:800px){.grid{grid-template-columns:1fr 1fr}}@media(max-width:540px){.grid{grid-template-columns:1fr}.top{padding:16px}.hero{padding:35px 18px}.wrap{margin:22px auto}}
@@ -31,6 +32,7 @@ footer{background:#102c27;color:#d4e1dc;padding:25px 20px;text-align:center;marg
 <section id="poll" style="margin-top:34px"><div class="section-head"><h2>استطلاع رأي تجريبي</h2></div><div class="card poll"><h3>ما الموضوع الذي تود متابعة تقارير أكثر عنه؟</h3><form id="pollForm"><label><input type="radio" name="choice" value="المجتمع والخدمات" required> المجتمع والخدمات</label><label><input type="radio" name="choice" value="التعليم والشباب"> التعليم والشباب</label><label><input type="radio" name="choice" value="الثقافة والتراث"> الثقافة والتراث</label><label><input type="radio" name="choice" value="الاقتصاد والمشروعات"> الاقتصاد والمشروعات</label><button type="submit">صوّت</button></form><div id="pollResult" aria-live="polite"></div><p class="hint">استطلاع غير علمي للتفاعل فقط، ولا يمثل جميع السوريين. تُحفظ المشاركة على هذا الجهاز فقط.</p></div></section>
 <section id="about" style="margin-top:34px"><div class="section-head"><h2>عن نبض سوريا</h2></div><div class="card"><p>نبض سوريا مشروع إعلامي تجريبي يهدف إلى تقديم محتوى واضح ومتوازن عن المجتمع السوري. نلتزم بالفصل بين الخبر والرأي، وإظهار المصادر والتصحيحات عند نشر مواد إخبارية فعلية.</p><p class="hint">للتواصل: أضف لاحقًا بريدًا رسميًا أو نموذج تواصل بعد تجهيز بيانات المشروع.</p></div></section>
 </main><footer>© <span id="year"></span> نبض سوريا · منصة مستقلة تجريبية · تحقّق قبل أن تشارك</footer>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script>
 document.getElementById('year').textContent=new Date().getFullYear();
 let allNews=[];
@@ -63,6 +65,35 @@ async function loadNews(){
 document.getElementById('newsSearch').addEventListener('input',renderNews);
 document.getElementById('refreshNews').addEventListener('click',loadNews);
 loadNews();
+
+const governorates=[
+{name:'دمشق',lat:33.5138,lng:36.2765},{name:'ريف دمشق',lat:33.25,lng:36.45},
+{name:'حلب',lat:36.2021,lng:37.1343},{name:'حمص',lat:34.7324,lng:36.7137},
+{name:'حماة',lat:35.1318,lng:36.7515},{name:'اللاذقية',lat:35.5317,lng:35.7901},
+{name:'طرطوس',lat:34.889,lng:35.8866},{name:'إدلب',lat:35.9306,lng:36.6339},
+{name:'الرقة',lat:35.9528,lng:39.0079},{name:'دير الزور',lat:35.3359,lng:40.1408},
+{name:'الحسكة',lat:36.5024,lng:40.7477},{name:'درعا',lat:32.6189,lng:36.1021},
+{name:'السويداء',lat:32.7089,lng:36.5661},{name:'القنيطرة',lat:33.125,lng:35.824}
+];
+function selectGovernorate(name){
+ document.getElementById('newsSearch').value=name;renderNews();
+ document.getElementById('mapSelection').textContent='تُعرض الأخبار التي تذكر '+name+' في العنوان أو الملخص أو اسم المصدر. قد لا تتوفر أخبار لكل محافظة.';
+ document.getElementById('news').scrollIntoView({behavior:'smooth',block:'start'});
+}
+function initSyriaMap(){
+ const buttons=document.getElementById('governorateButtons');
+ buttons.innerHTML=governorates.map(g=>'<button type="button" data-governorate="'+g.name+'">'+g.name+'</button>').join('')+'<button type="button" id="clearGovernorate">عرض كل الأخبار</button>';
+ buttons.querySelectorAll('[data-governorate]').forEach(b=>b.addEventListener('click',()=>selectGovernorate(b.dataset.governorate)));
+ document.getElementById('clearGovernorate').addEventListener('click',()=>{document.getElementById('newsSearch').value='';renderNews();document.getElementById('mapSelection').textContent='تم إلغاء التصفية وعرض كل الأخبار.';});
+ if(!window.L){document.getElementById('syriaMap').innerHTML='<p style="padding:20px">تعذر تحميل الخريطة. يمكنك اختيار المحافظة من الأزرار أدناه.</p>';return;}
+ const map=L.map('syriaMap').setView([35.1,38.6],6);
+ L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
+ governorates.forEach(g=>L.marker([g.lat,g.lng]).addTo(map).bindPopup('<strong>'+g.name+'</strong><br><button type="button" data-governorate="'+g.name+'" class="map-go">عرض الأخبار</button>'));
+ document.getElementById('syriaMap').addEventListener('click',e=>{const b=e.target.closest('[data-governorate].map-go');if(b)selectGovernorate(b.dataset.governorate);});
+ setTimeout(()=>map.invalidateSize(),300);
+}
+
+initSyriaMap();
 const key='nabdSyriaPoll';
 document.getElementById('pollForm').addEventListener('submit',e=>{e.preventDefault();const v=new FormData(e.target).get('choice');localStorage.setItem(key,v);render();});
 function render(){const v=localStorage.getItem(key);document.getElementById('pollResult').innerHTML=v?'<p><strong>تم تسجيل اختيارك: '+v.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))+'</strong></p><p class="hint">شكرًا لمشاركتك.</p>':'';}
